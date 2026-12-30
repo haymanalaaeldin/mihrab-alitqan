@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="محراب الإتقان">
+<meta name="description" content="البداية السريعة لتطبيق محراب الإتقان — تخطيط ومراجعة ومتابعة لحفظ القرآن الكريم">
+<title>البداية السريعة — محراب الإتقان (تخطيط ومراجعة ومتابعة لحفظ القرآن الكريم)</title>
+<style>
+  @font-face { font-family: "Noto Naskh Arabic"; src: url("assets/fonts/NotoNaskhArabic-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Noto Naskh Arabic"; src: url("assets/fonts/NotoNaskhArabic-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; }
+  @font-face { font-family: "Droid Arabic Kufi"; src: url("assets/fonts/DroidArabicKufi.ttf") format("truetype"); font-weight: 400; font-style: normal; }
+  :root {
+    --green: #0b6b55; --green-dark: #074a3a; --green-deep: #05382c;
+    --green-soft: #e9f4ef; --green-line: #b9d9cd;
+    --ink: #182622; --muted: #52645e; --line: #d4e0da;
+    --bg: #e8ede9; --paper: #fffdf8;
+    --font-body: "Noto Naskh Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+    --font-head: "Droid Arabic Kufi", "Noto Naskh Arabic", "Segoe UI", Tahoma, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 17px; line-height: 1.85; }
+  a { color: var(--green); }
+  .quick-bar { background: rgba(251, 247, 238, .96); border-bottom: 1px solid #dfe8e2; padding: 8px 24px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; }
+  .quick-bar .brand { display: flex; align-items: center; gap: 8px; font-family: var(--font-head); color: var(--green-deep); text-decoration: none; font-size: 14px; }
+  .quick-bar .brand img { width: 26px; height: 26px; }
+  .quick-book { max-width: 940px; margin: 16px auto 40px; background: var(--paper); box-shadow: 0 4px 28px rgba(10, 30, 24, .10); border-radius: 6px; overflow: hidden; }
+  .sheet { padding: 34px 44px 30px; }
+  .sheet + .sheet { border-top: 1px solid var(--line); }
+  .qs-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 20px; padding-bottom: 14px; border-bottom: 1.5px solid var(--green); margin-bottom: 14px; }
+  .qs-head .k { color: var(--green); font-family: var(--font-head); font-size: 12px; margin: 0 0 4px; }
+  .qs-head h1 { font-family: var(--font-head); font-weight: 400; font-size: 34px; line-height: 1.3; margin: 0 0 4px; color: var(--green-deep); }
+  .qs-head .sub { margin: 0; color: #33443f; font-size: 16px; }
+  .qs-head img { width: 66px; height: 66px; flex: none; margin-top: 4px; }
+  .qs-lead { font-size: 16.5px; color: #2f413b; margin: 0 0 12px; }
+  .qs-lead strong { color: var(--green-dark); }
+  h2.qs-sec { font-family: var(--font-head); font-weight: 400; font-size: 20px; color: var(--green-dark); margin: 18px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--green-line); }
+  .step { display: flex; gap: 14px; align-items: stretch; border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 12px 14px; margin: 0 0 12px; break-inside: avoid; }
+  .step-copy { flex: 1; min-width: 0; }
+  .step-num {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 30px; height: 30px; border-radius: 50%;
+    background: var(--green); color: #fff; font-family: var(--font-head); font-size: 14px;
+    margin-inline-end: 6px; vertical-align: middle;
+  }
+  .step h3 { display: inline; font-size: 18.5px; font-weight: 700; color: var(--green-deep); vertical-align: middle; margin: 0; }
+  .step p { margin: 5px 0 4px; font-size: 15.5px; line-height: 1.8; }
+  .step ol { margin: 4px 0 0; padding-inline-start: 22px; font-size: 15.5px; line-height: 1.8; }
+  .step li { margin-bottom: 2px; }
+  .step-fig { flex: 0 0 205px; display: flex; flex-direction: column; justify-content: center; }
+  .step-fig img { width: 100%; height: auto; border: 1px solid #c5d6ce; border-radius: 7px; display: block; }
+  .step-fig span { display: block; text-align: center; font-size: 11.5px; color: var(--muted); margin-top: 4px; }
+  .ui { display: inline-block; background: var(--green-soft); border: 1px solid var(--green-line); color: var(--green-dark); border-radius: 6px; padding: 0 6px; font-size: .88em; font-weight: 700; line-height: 1.6; }
+  .qs-tip { background: #f0f8f4; border: 1px solid var(--green-line); border-inline-start: 3px solid var(--green); border-radius: 8px; padding: 8px 12px; font-size: 14.5px; margin: 10px 0 0; }
+  .qs-tip strong { color: var(--green-dark); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 8px; }
+  .box { border: 1px solid var(--line); border-radius: 10px; padding: 10px 13px; background: #fcfdfc; }
+  .box h3 { margin: 0 0 4px; font-size: 16px; color: var(--green-dark); }
+  .box ul { margin: 0; padding-inline-start: 18px; font-size: 14.5px; line-height: 1.8; }
+  table.ref { width: 100%; border-collapse: collapse; font-size: 14.5px; line-height: 1.7; margin-top: 8px; }
+  table.ref th, table.ref td { border: 1px solid var(--line); padding: 5px 9px; text-align: start; }
+  table.ref th { background: var(--green-soft); color: var(--green-dark); }
+  table.ref tbody tr:nth-child(even) td { background: #fafcfb; }
+  .qs-foot { margin-top: 14px; padding-top: 8px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12.5px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+  @media screen and (max-width: 760px) {
+    .sheet { padding: 22px 18px; }
+    .step { flex-direction: column; }
+    .step-fig { flex-basis: auto; width: 100%; }
+    .two { grid-template-columns: 1fr; }
+    .qs-head h1 { font-size: 27px; }
+  }
+  @page { size: A4; margin: 13mm 13mm 16mm 13mm; }
+  @media print {
+    html, body { background: #fff !important; }
+    body { font-size: 10.6pt; line-height: 1.72; }
+    .no-print { display: none !important; }
+    .quick-book { max-width: none; margin: 0; box-shadow: none; border-radius: 0; background: #fff; overflow: visible; }
+    .sheet { padding: 0; }
+    .sheet + .sheet { break-before: page; page-break-before: always; border: 0; }
+    .qs-head { padding-bottom: 2.6mm; margin-bottom: 2.6mm; border-bottom-width: 1pt; }
+    .qs-head .k { font-size: 8.6pt; margin-bottom: 1mm; }
+    .qs-head h1 { font-size: 24pt; line-height: 1.25; margin-bottom: 1mm; }
+    .qs-head .sub { font-size: 10.4pt; }
+    .qs-head img { width: 15mm; height: 15mm; }
+    .qs-lead { font-size: 10.8pt; margin-bottom: 2.4mm; }
+    h2.qs-sec { font-size: 13pt; margin: 3.6mm 0 2.2mm; padding-bottom: 1.2mm; }
+    .step { gap: 3mm; padding: 2.4mm 3mm; margin-bottom: 2.8mm; border-radius: 2mm; border: 0.5pt solid #cfdcd5; }
+    .step-num { width: 5.8mm; height: 5.8mm; font-size: 8.6pt; margin-inline-end: 1.6mm; }
+    .step h3 { font-size: 11.6pt; }
+    .step p, .step ol { font-size: 9.5pt; line-height: 1.65; }
+    .step ol { padding-inline-start: 5mm; margin-top: 1mm; }
+    .step li { margin-bottom: 0.4mm; }
+    .step-fig { flex: 0 0 62mm; }
+    .step-fig img { border: 0.5pt solid #b7c9c1; border-radius: 1.2mm; }
+    .step-fig span { font-size: 7.8pt; margin-top: 1mm; }
+    .ui { background: none; border: 0; padding: 0; color: #075a46; font-size: 1em; border-radius: 0; }
+    .qs-tip { padding: 2mm 2.8mm; font-size: 9.2pt; border-radius: 1.2mm; margin-top: 2mm; }
+    .two { gap: 2.6mm; }
+    .box { padding: 2.2mm 2.8mm; border-radius: 1.6mm; }
+    .box h3 { font-size: 10.4pt; }
+    .box ul { font-size: 9pt; line-height: 1.62; padding-inline-start: 4.4mm; }
+    table.ref { font-size: 8.9pt; line-height: 1.55; }
+    table.ref th, table.ref td { padding: 1.1mm 1.6mm; border: 0.45pt solid #c0d2ca; }
+    table.ref th { background: #e6f2ed !important; }
+    table.ref tbody tr:nth-child(even) td { background: #f8fbfa !important; }
+    .qs-foot { font-size: 8pt; margin-top: 3mm; padding-top: 1.8mm; }
+  }
+</style>
+</head>
+<body>
+<nav class="quick-bar no-print" aria-label="روابط سريعة">
+  <a class="brand" href="دليل-المستخدم-محراب-الإتقان.html"><img src="assets/mihrab-alitqan-mark.svg" alt="" /> محراب الإتقان — البداية السريعة</a>
+  <span><a href="دليل-المستخدم-محراب-الإتقان.pdf">الدليل الكامل (PDF)</a> · <a href="دليل-المستخدم-محراب-الإتقان.html">الدليل الكامل (HTML)</a></span>
+</nav>
+
+<main class="quick-book">
+  <!-- ============ PAGE 1 ============ -->
+  <section class="sheet">
+    <header class="qs-head">
+      <div>
+        <p class="k">دليل البدء في ثلاث صفحات</p>
+        <h1>البداية السريعة</h1>
+        <p class="sub">محراب الإتقان — تخطيط ومراجعة ومتابعة لحفظ القرآن الكريم</p>
+      </div>
+      <img src="assets/mihrab-alitqan-mark.svg" alt="شعار محراب الإتقان" />
+    </header>
+    <p class="qs-lead">خمس خطوات قصيرة تكفي لتشغيل التطبيق والانتفاع به من اليوم الأول: <strong>أنشئ خطتك</strong>، <strong>سجّل يومك</strong>، <strong>اقرأ من المصحف</strong>، <strong>سجّل أخطاءك واختبر نفسك</strong>، <strong>واحفظ نسخة احتياطية</strong>. التفاصيل الكاملة والأمثلة في <strong>الدليل الكامل</strong> المرفق. <strong>تنبيه:</strong> تطبيق مستقل غير رسمي، غير تابع للتطبيق الرسمي للمنهج؛ مبني على منهجية الحصون الخمسة للشيخ سعيد أبو العلا حمزة، ولا يصدر أحكامًا شرعية.</p>
+
+    <div class="step">
+      <div class="step-copy">
+        <span class="step-num">1</span><h3>أنشئ خطتك الأولى</h3>
+        <ol>
+          <li>شغّل <span class="ui">mihrab-alitqan.exe</span>؛ ستظهر شاشة البداية (لا تُنشأ خطة تلقائيًا).</li>
+          <li>اضغط <span class="ui">خطة حفظ جديدة</span> واكتب اسم الخطة واسم الطالب (اختياري)، واختر <strong>وحدة الحفظ</strong> (<span class="ui">صفحة</span>، <span class="ui">نصف صفحة</span>، <span class="ui">ربع</span>، <span class="ui">حزب</span>، <span class="ui">جزء</span>، <span class="ui">آية</span>، <span class="ui">سطر</span>، أو <span class="ui">موضوع</span>) و<strong>الترتيب</strong> (<span class="ui">عكسي (الفاتحة ثم الناس رجوعًا)</span> أو <span class="ui">عادي</span>) والكمية اليومية.</li>
+          <li>في الخطوة الثانية حدّد <span class="ui">تاريخ البداية</span>، وأبقِ <span class="ui">أسبوع التحضير قبل بدء الحفظ</span> مُفعّلًا (٧ أيام تحضير ثم يبدأ الحفظ الجديد).</li>
+          <li>راجع الملخص واضغط <span class="ui">إنشاء الخطة</span>.</li>
+        </ol>
+      </div>
+      <div class="step-fig">
+        <img src="screenshots/raw/wizard-step1.png" alt="الخطوة الأولى من معالج إنشاء الخطة في محراب الإتقان" />
+        <span>معالج الخطة — الخطوة 1: البيانات</span>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-copy">
+        <span class="step-num">2</span><h3>افتح «اليوم» وسجّل إنجازك</h3>
+        <ol>
+          <li>اضغط <span class="ui">اليوم</span> في شريط التنقل (أو <span class="ui">انتقل إلى اليوم</span> في لوحة المتابعة).</li>
+          <li>اقرأ <span class="ui">تفاصيل اليوم</span> ثم أنجز ما تستطيع، وعلّم مربّعات <span class="ui">الحصون الخمسة</span> (القراءة المستمرة، الاستماع المنهجي، التحضير، القريب، البعيد).</li>
+          <li>في <span class="ui">تسجيل الإنجاز</span> اختر <span class="ui">حالة الإتقان</span> (غيبًا / بالنظر / يحتاج إعادة) وأضف ملاحظة إن شئت.</li>
+          <li>اضغط <span class="ui">تسجيل الإنجاز</span> — أو <span class="ui">حفظ التقدم الجزئي</span> إن لم تكمل. زر <span class="ui">جلسة موجهة</span> يقودك خطوة بخطوة.</li>
+        </ol>
+      </div>
+      <div class="step-fig">
+        <img src="screenshots/raw/today-day.png" alt="شاشة اليوم وفيها تفاصيل اليوم والحصون الخمسة وتسجيل الإنجاز" />
+        <span>شاشة «اليوم» — يوم حفظ جديد</span>
+      </div>
+    </div>
+    <div class="qs-tip"><strong>إن كنت في أسبوع التحضير:</strong> ستعرض «اليوم» بطاقة «يوم التحضير — لا حفظ جديد اليوم» وهذا طبيعي؛ استمر على التحضير والقراءة والاستماع حتى يبدأ الحفظ الجديد. اضغط <span class="ui">معاينة بطاقة أول يوم حفظ</span> لترى شكل اليوم الأول.</div>
+  </section>
+
+  <!-- ============ PAGE 2 ============ -->
+  <section class="sheet">
+    <h2 class="qs-sec">تابع الخطوات</h2>
+    <div class="step">
+      <div class="step-copy">
+        <span class="step-num">3</span><h3>اقرأ وردك من المصحف داخل التطبيق</h3>
+        <ol>
+          <li>من «اليوم» اضغط <span class="ui">قراءة المصحف</span>، أو افتح قسم <span class="ui">المصحف</span>.</li>
+          <li>يُفتح المصحف على مهمّة يومك؛ استخدم <strong>شرائح المهام</strong> (الحفظ الجديد، القراءة المستمرة، الاستماع المنهجي، التحضير الأسبوعي، تحضير الغد، القريب، البعيد) لعرض صفحات كل مهمة، أو <span class="ui">المصحف كامل</span> للتصفّح الحر (٦٠٤ صفحات).</li>
+          <li>استخدم <span class="ui">التالي</span> و<span class="ui">السابق</span>، وزرّي <span class="ui">+</span>/<span class="ui">−</span> لتغيير حجم الخط.</li>
+          <li>بعد القراءة اضغط <span class="ui">أكملت القراءة</span> ليُسجَّل حصن القراءة المستمرة لليوم (في أيام الدراسة).</li>
+        </ol>
+      </div>
+      <div class="step-fig">
+        <img src="screenshots/raw/mushaf-hifz.png" alt="المصحف داخل التطبيق مع شرائح مهام اليوم" />
+        <span>المصحف — مهمة الحفظ الجديد</span>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-copy">
+        <span class="step-num">4</span><h3>سجّل أخطاءك واختبر نفسك</h3>
+        <ol>
+          <li><strong>الأخطاء:</strong> اكتب المرجع النصي (مثل «البقرة 255»)، واختر نوع الخطأ، ثم <span class="ui">حفظ الخطأ</span>. راجع الأخطاء المستحقة بزرّي <span class="ui">نجح</span> / <span class="ui">متردد</span> / <span class="ui">تعثر</span>، أو <span class="ui">حلّ</span> / <span class="ui">تم الحل مع المراقبة</span>.</li>
+          <li><strong>الاختبار:</strong> من قسم <span class="ui">الاختبار</span> اختر المصدر والوضع والعدد ثم <span class="ui">توليد الأسئلة</span>؛ أظهر الجواب وقيّم كل سؤال (استرجاع نظيف / تردد / احتاج تلميحًا / خطأ) ثم <span class="ui">حفظ النتائج</span>.</li>
+          <li><strong>التدريب:</strong> في بطاقة <span class="ui">التسميع والتدريب</span> اختر «تسميع قبل الكشف» وحدّد النطاق ثم <span class="ui">ابدأ الجلسة</span>؛ استعن بـ<span class="ui">أول الكلمات</span> أو <span class="ui">أظهر النص</span> ثم قيّم واحفظ. وجرّب <span class="ui">المتشابهات</span> للتدرب على الأزواج المتشابهة.</li>
+        </ol>
+      </div>
+      <div class="step-fig">
+        <img src="screenshots/raw/errors.png" alt="صفحة الأخطاء في محراب الإتقان مع نموذج إضافة خطأ وجدول الأخطاء" />
+        <span>صفحة «الأخطاء» — إضافة ومراجعة</span>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-copy">
+        <span class="step-num">5</span><h3>احفظ بياناتك بنسخة احتياطية</h3>
+        <ol>
+          <li>إذا ظهر في لوحة المتابعة تنبيه <span class="ui">نسخة احتياطية موصى بها</span> فاضغط <span class="ui">نسخ احتياطي الآن</span>.</li>
+          <li>أو افتح <span class="ui">الإعدادات</span> ← <span class="ui">البيانات والنسخ الاحتياطي</span> ← <span class="ui">نسخة احتياطية الآن</span> (تُحفظ أحدث ٢٠ نسخة تلقائيًا في مجلد البيانات).</li>
+          <li>لاستعادة نسخة: اضغط <span class="ui">استعادة</span> بجانبها، راجع <strong>معاينة الاستعادة</strong> (فحص السلامة، الملفات، الأعداد)، ثم <span class="ui">تأكيد الاستعادة</span> أو <span class="ui">إلغاء</span>.</li>
+          <li>لنقل بياناتك إلى جهاز آخر: <span class="ui">تصدير نسخة احتياطية كاملة (ملف قاعدة البيانات)</span> ثم استعدها هناك.</li>
+        </ol>
+      </div>
+      <div class="step-fig">
+        <img src="screenshots/raw/settings-backup.png" alt="بطاقة البيانات والنسخ الاحتياطي في الإعدادات مع معاينة الاستعادة" />
+        <span>النسخ الاحتياطي ومعاينة الاستعادة</span>
+      </div>
+    </div>
+    <div class="qs-tip"><strong>لا تخف من الأيام الفائتة:</strong> إذا فاتك يوم أو أكثر تظهر في لوحة المتابعة بطاقة <span class="ui">معالجة الأيام الفائتة</span> تعرض عليك «متابعة الخطة كما هي» أو «توزيع المتبقي حتى نهاية الخطة» بمعاينة قبل التطبيق — ولا يتغير شيء قبل تأكيدك.</div>
+  </section>
+
+  <!-- ============ PAGE 3 ============ -->
+  <section class="sheet">
+    <h2 class="qs-sec">عادات صغيرة تصنع فرقًا</h2>
+    <div class="two">
+      <div class="box">
+        <h3>للطالب</h3>
+        <ul>
+          <li>افتح «اليوم» كل يوم وسجّل وردك — حتى التقدم الجزئي أفضل من لا شيء.</li>
+          <li>فعّل <strong>التذكير اليومي</strong> من الإعدادات (لافتة داخل التطبيق عند عدم إنجاز اليوم).</li>
+          <li>عندما تريد معرفة سبب مهام اليوم اضغط <strong>«لماذا هذه المهام اليوم؟»</strong>.</li>
+          <li>راجع أخطاءك في مواعيدها، ولا تنسَ اختبار نفسك من الذاكرة قبل كشف النص.</li>
+          <li>خذ نسخة احتياطية دوريًا واحتفظ بنسخة خارج الجهاز.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3>للمعلّم</h3>
+        <ul>
+          <li>أنشئ لكل طالب <strong>ملفًا شخصيًا</strong> مستقلًا (من شاشة البداية أو الإعدادات ← إنشاء ملف جديد).</li>
+          <li>اطبع <strong>تقرير الملفات</strong> لمتابعة جميع الطلاب في صفحة واحدة، و<strong>تقرير طلاب CSV</strong> لفتحه في Excel.</li>
+          <li>استخدم وضع <strong>تحقق شفهي (للمعلّم)</strong> من بطاقة التسميع والتدريب: تختار ملف المتعلم وتقيّمه، وتُحفظ النتيجة في سجله.</li>
+          <li>اطبع <strong>بطاقة اليوم</strong> أو <strong>بطاقة يوم فارغة</strong> و<strong>ورقة المتابعة الأسبوعية</strong> و<strong>شهادات المحطات</strong> من قسم التقارير.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="qs-tip"><strong>لماذا تختلف عن الورقة التقليدية؟</strong> يجمع محراب الإتقان بين منهج الحصون الخمسة ومرونة رقمية: ترتيب عكسي أو عادي، ثماني وحدات حفظ (منها نصف صفحة والآية والموضوعات التي تستوردها)، أسبوع تحضير مدمج، مصحف مربوط بمهام اليوم، تتبّع للأخطاء والاسترجاع، اختبار وتدريب، نسخ احتياطي آمن، وتقارير جاهزة للطباعة — وكل ذلك دون إنترنت.</div>
+
+    <h2 class="qs-sec">أين أجد التفاصيل؟</h2>
+    <table class="ref">
+      <thead><tr><th scope="col">تريد أن تعرف…</th><th scope="col">اقرأ في الدليل الكامل</th></tr></thead>
+      <tbody>
+        <tr><td>إنشاء الخطة، معالجها، وقائمة خططك المحفوظة</td><td>الفصل 1</td></tr>
+        <tr><td>لوحة المتابعة، المؤشرات، والتنبيهات</td><td>الفصل 2</td></tr>
+        <tr><td>جدول الخطة، البحث، أسبوع التحضير، وإعادة الجدولة</td><td>الفصل 3</td></tr>
+        <tr><td>شاشة اليوم، الحصون، الجلسة الموجهة، التذكير، والاستماع</td><td>الفصل 4</td></tr>
+        <tr><td>المصحف بمهامه، «المصحف كامل»، وفَتْح PDF</td><td>الفصل 5</td></tr>
+        <tr><td>الأخطاء ومواعيد مراجعتها وجدول «الاسترجاع والتثبيت»</td><td>الفصل 6</td></tr>
+        <tr><td>الاختبار، التسميع والتدريب، والمتشابهات</td><td>الفصل 7</td></tr>
+        <tr><td>الطباعة والتقارير وتقارير الفترات وملفات التصدير</td><td>الفصل 8</td></tr>
+        <tr><td>النسخ الاحتياطي، الاستعادة، الإيقاف المؤقت، وبدء خطة جديدة</td><td>الفصل 9</td></tr>
+        <tr><td>إدارة عدة طلاب والتحقق الشفهي</td><td>الفصل 10</td></tr>
+        <tr><td>كل بطاقات الإعدادات وحقولها</td><td>الفصل 11</td></tr>
+        <tr><td>حل أكثر المشكلات شيوعًا</td><td>الفصل 12</td></tr>
+        <tr><td>الترتيب العكسي، الوحدات المتعددة، الموضوعات، والمزيد</td><td>الفصل 14</td></tr>
+      </tbody>
+    </table>
+    <div class="qs-foot">
+      <span>محراب الإتقان — البداية السريعة · الإصدار 0.1.0 (ديسمبر 2026)</span>
+      <span>الدليل الكامل: «دليل-المستخدم-محراب-الإتقان.pdf» (٨٩ صفحة) · و«البداية السريعة» هذه ملف مستقل</span>
+    </div>
+  </section>
+</main>
+</body>
+</html>

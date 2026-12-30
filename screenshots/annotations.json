@@ -1,0 +1,1413 @@
+{
+  "landing-first-run": [
+    {
+      "selector": "[data-testid=\"landing-new-plan\"]",
+      "x": 618,
+      "y": 363,
+      "w": 183,
+      "h": 40
+    },
+    {
+      "selector": "[data-testid=\"landing-settings\"]",
+      "x": 479,
+      "y": 363,
+      "w": 130,
+      "h": 40
+    }
+  ],
+  "wizard-step1": [
+    {
+      "selector": "[data-testid=\"wizard-name\"]",
+      "x": 646,
+      "y": 215,
+      "w": 297,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"wizard-student-name\"]",
+      "x": 337,
+      "y": 215,
+      "w": 297,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"wizard-unit\"]",
+      "x": 646,
+      "y": 281,
+      "w": 297,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"wizard-order\"]",
+      "x": 337,
+      "y": 281,
+      "w": 297,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"wizard-qty\"]",
+      "x": 646,
+      "y": 347,
+      "w": 297,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"wizard-next\"]",
+      "x": 889,
+      "y": 393,
+      "w": 54,
+      "h": 30
+    }
+  ],
+  "wizard-step2": [
+    {
+      "selector": "[data-testid=\"wizard-start\"]",
+      "x": 820,
+      "y": 215,
+      "w": 123,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"wizard-prep\"]",
+      "x": 792,
+      "y": 212,
+      "w": 13,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"wizard-next\"]",
+      "x": 822,
+      "y": 345,
+      "w": 54,
+      "h": 30
+    }
+  ],
+  "wizard-step3": [
+    {
+      "selector": "[data-testid=\"wizard-step-review\"]",
+      "x": 337,
+      "y": 192,
+      "w": 606,
+      "h": 245
+    },
+    {
+      "selector": "[data-testid=\"wizard-create\"]",
+      "x": 792,
+      "y": 452,
+      "w": 84,
+      "h": 30
+    }
+  ],
+  "dashboard-prep-week": [
+    {
+      "selector": "[data-testid=\"dashboard-hero\"]",
+      "x": 20,
+      "y": 150,
+      "w": 1225,
+      "h": 217
+    },
+    {
+      "selector": "[data-testid=\"prep-today-banner\"]",
+      "x": 20,
+      "y": 407,
+      "w": 1225,
+      "h": 269
+    },
+    {
+      "selector": "[data-testid=\"kpi-done\"]",
+      "x": 1116,
+      "y": 730,
+      "w": 62,
+      "h": 25
+    }
+  ],
+  "today-prep-day": [
+    {
+      "selector": "[data-testid=\"prep-card\"]",
+      "x": 20,
+      "y": 247,
+      "w": 1240,
+      "h": 304
+    },
+    {
+      "selector": "[data-testid=\"prep-open-mushaf\"]",
+      "x": 229,
+      "y": 264,
+      "w": 126,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"prep-preview-day1\"]",
+      "x": 37,
+      "y": 264,
+      "w": 184,
+      "h": 30
+    }
+  ],
+  "mushaf-prep-week": [
+    {
+      "selector": "[data-testid=\"mushaf-task-prep\"]",
+      "x": 896,
+      "y": 226,
+      "w": 157,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-task-range\"]",
+      "x": 227,
+      "y": 264,
+      "w": 826,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"mushaf-paper\"]",
+      "x": 260,
+      "y": 387,
+      "w": 760,
+      "h": 351
+    },
+    {
+      "selector": "[data-testid=\"mushaf-page-meta\"]",
+      "x": 928,
+      "y": 332,
+      "w": 125,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"mushaf-next\"]",
+      "x": 999,
+      "y": 290,
+      "w": 54,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-open-pdf\"]",
+      "x": 789,
+      "y": 328,
+      "w": 56,
+      "h": 26
+    }
+  ],
+  "dashboard": [
+    {
+      "selector": "[data-testid=\"dashboard-hero\"]",
+      "x": 20,
+      "y": 150,
+      "w": 1225,
+      "h": 217
+    },
+    {
+      "selector": "[data-testid=\"backup-reminder\"]",
+      "x": 20,
+      "y": 407,
+      "w": 1225,
+      "h": 114
+    },
+    {
+      "selector": "[data-testid=\"recovery-card\"]",
+      "x": 20,
+      "y": 537,
+      "w": 1225,
+      "h": 207
+    }
+  ],
+  "recovery-preview": [
+    {
+      "selector": "[data-testid=\"recovery-card\"]",
+      "x": 20,
+      "y": 257,
+      "w": 1225,
+      "h": 368
+    },
+    {
+      "selector": "[data-testid=\"recovery-preview\"]",
+      "x": 37,
+      "y": 415,
+      "w": 1191,
+      "h": 148
+    },
+    {
+      "selector": "[data-testid=\"recovery-apply\"]",
+      "x": 1090,
+      "y": 508,
+      "w": 125,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"recovery-cancel\"]",
+      "x": 1034,
+      "y": 508,
+      "w": 48,
+      "h": 30
+    }
+  ],
+  "plan-table": [
+    {
+      "selector": "[data-testid=\"plan-search\"]",
+      "x": 925,
+      "y": 334,
+      "w": 320,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"plan-table\"]",
+      "x": 21,
+      "y": 377,
+      "w": 1223,
+      "h": 503
+    },
+    {
+      "selector": "[data-testid=\"plan-days\"]",
+      "x": 1143,
+      "y": 251,
+      "w": 27,
+      "h": 25
+    }
+  ],
+  "plan-replan": [
+    {
+      "selector": "[data-testid=\"replan-preview\"]",
+      "x": 550,
+      "y": 517,
+      "w": 57,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"replan-diff\"]",
+      "x": 37,
+      "y": 630,
+      "w": 571,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"replan-apply\"]",
+      "x": 393,
+      "y": 517,
+      "w": 149,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"target-suggest\"]",
+      "x": 873,
+      "y": 667,
+      "w": 85,
+      "h": 30
+    }
+  ],
+  "mushaf-hifz": [
+    {
+      "selector": "[data-testid=\"mushaf-task-hifz\"]",
+      "x": 918,
+      "y": 226,
+      "w": 128,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-task-reading\"]",
+      "x": 760,
+      "y": 226,
+      "w": 150,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-task-range\"]",
+      "x": 220,
+      "y": 302,
+      "w": 826,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"mushaf-paper\"]",
+      "x": 253,
+      "y": 429,
+      "w": 760,
+      "h": 451
+    },
+    {
+      "selector": "[data-testid=\"mushaf-page-meta\"]",
+      "x": 922,
+      "y": 372,
+      "w": 124,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"mushaf-next\"]",
+      "x": 991,
+      "y": 328,
+      "w": 54,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-open-pdf\"]",
+      "x": 683,
+      "y": 368,
+      "w": 56,
+      "h": 26
+    }
+  ],
+  "mushaf-reading": [
+    {
+      "selector": "[data-testid=\"mushaf-task-reading\"]",
+      "x": 760,
+      "y": 226,
+      "w": 150,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-task-range\"]",
+      "x": 220,
+      "y": 302,
+      "w": 826,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"mushaf-page-meta\"]",
+      "x": 907,
+      "y": 372,
+      "w": 138,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"mushaf-next\"]",
+      "x": 991,
+      "y": 328,
+      "w": 54,
+      "h": 30
+    }
+  ],
+  "mushaf-full": [
+    {
+      "selector": "[data-testid=\"mushaf-page-input\"]",
+      "x": 859,
+      "y": 330,
+      "w": 65,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-go\"]",
+      "x": 797,
+      "y": 316,
+      "w": 54,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-today-page\"]",
+      "x": 704,
+      "y": 316,
+      "w": 84,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-next\"]",
+      "x": 999,
+      "y": 316,
+      "w": 54,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-prev\"]",
+      "x": 932,
+      "y": 316,
+      "w": 59,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"mushaf-page-meta\"]",
+      "x": 984,
+      "y": 374,
+      "w": 69,
+      "h": 18
+    }
+  ],
+  "today-day": [
+    {
+      "selector": "[data-testid=\"day-select\"]",
+      "x": 20,
+      "y": 201,
+      "w": 165,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"open-mushaf\"]",
+      "x": 161,
+      "y": 283,
+      "w": 126,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"guided-start\"]",
+      "x": 37,
+      "y": 283,
+      "w": 116,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"day-card\"] .day-details",
+      "x": 37,
+      "y": 375,
+      "w": 1188,
+      "h": 164
+    },
+    {
+      "selector": "[data-testid=\"why-today\"]",
+      "x": 37,
+      "y": 552,
+      "w": 1188,
+      "h": 41
+    },
+    {
+      "selector": "[data-testid=\"day-card\"] .pillars",
+      "x": 37,
+      "y": 671,
+      "w": 1188,
+      "h": 92
+    }
+  ],
+  "today-why": [
+    {
+      "selector": "[data-testid=\"why-today\"]",
+      "x": 37,
+      "y": 420,
+      "w": 1188,
+      "h": 223
+    },
+    {
+      "selector": "[data-testid=\"why-today-list\"]",
+      "x": 50,
+      "y": 452,
+      "w": 1162,
+      "h": 139
+    }
+  ],
+  "today-guided": [
+    {
+      "selector": "[data-testid=\"guided-panel\"]",
+      "x": 37,
+      "y": 305,
+      "w": 1188,
+      "h": 269
+    },
+    {
+      "selector": "[data-testid=\"guided-flag\"]",
+      "x": 1192,
+      "y": 482,
+      "w": 13,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"guided-next\"]",
+      "x": 1154,
+      "y": 515,
+      "w": 54,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"guided-focus\"]",
+      "x": 1062,
+      "y": 515,
+      "w": 84,
+      "h": 30
+    }
+  ],
+  "today-focus": [
+    {
+      "selector": "[data-testid=\"focus-overlay\"]",
+      "x": 0,
+      "y": 0,
+      "w": 1265,
+      "h": 880
+    },
+    {
+      "selector": "[data-testid=\"focus-next\"]",
+      "x": 936,
+      "y": 500,
+      "w": 54,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"focus-exit\"]",
+      "x": 797,
+      "y": 500,
+      "w": 131,
+      "h": 30
+    }
+  ],
+  "today-log": [
+    {
+      "selector": "[data-testid=\"mastery-select\"]",
+      "x": 637,
+      "y": 335,
+      "w": 571,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"day-card\"] textarea",
+      "x": 54,
+      "y": 425,
+      "w": 1154,
+      "h": 42
+    },
+    {
+      "selector": "[data-testid=\"today-complete\"]",
+      "x": 1089,
+      "y": 479,
+      "w": 119,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"today-partial\"]",
+      "x": 964,
+      "y": 479,
+      "w": 118,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"today-undo\"]",
+      "x": 815,
+      "y": 479,
+      "w": 140,
+      "h": 30
+    }
+  ],
+  "today-audio": [
+    {
+      "selector": "[data-testid=\"audio-card\"]",
+      "x": 20,
+      "y": 578,
+      "w": 1225,
+      "h": 267
+    },
+    {
+      "selector": "[data-testid=\"audio-track\"]",
+      "x": 1092,
+      "y": 719,
+      "w": 136,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"audio-play\"]",
+      "x": 950,
+      "y": 719,
+      "w": 59,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"audio-speed\"]",
+      "x": 1159,
+      "y": 785,
+      "w": 69,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"audio-repeat\"]",
+      "x": 1094,
+      "y": 785,
+      "w": 53,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"audio-gap\"]",
+      "x": 958,
+      "y": 785,
+      "w": 124,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"audio-loop\"]",
+      "x": 930,
+      "y": 782,
+      "w": 13,
+      "h": 30
+    }
+  ],
+  "errors": [
+    {
+      "selector": "[data-testid=\"error-reference\"]",
+      "x": 1076,
+      "y": 289,
+      "w": 152,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"error-kind\"]",
+      "x": 929,
+      "y": 289,
+      "w": 135,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"error-add\"]",
+      "x": 1149,
+      "y": 463,
+      "w": 79,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"error-filters\"]",
+      "x": 37,
+      "y": 594,
+      "w": 1191,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"errors-table\"]",
+      "x": 37,
+      "y": 624,
+      "w": 1191,
+      "h": 202
+    }
+  ],
+  "errors-summary": [
+    {
+      "selector": "[data-testid=\"error-kind-summary\"]",
+      "x": 20,
+      "y": 369,
+      "w": 1225,
+      "h": 142
+    },
+    {
+      "selector": "[data-testid=\"recurring-errors\"]",
+      "x": 37,
+      "y": 615,
+      "w": 1191,
+      "h": 74
+    }
+  ],
+  "errors-recall": [
+    {
+      "selector": "[data-testid=\"recall-filters\"]",
+      "x": 37,
+      "y": 516,
+      "w": 1191,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"recall-table\"]",
+      "x": 37,
+      "y": 546,
+      "w": 1191,
+      "h": 123
+    },
+    {
+      "selector": "[data-testid=\"recall-history\"]",
+      "x": 37,
+      "y": 680,
+      "w": 1191,
+      "h": 147
+    },
+    {
+      "selector": "[data-testid=\"recall-history-close\"]",
+      "x": 1141,
+      "y": 788,
+      "w": 74,
+      "h": 26
+    }
+  ],
+  "quiz-question": [
+    {
+      "selector": "[data-testid=\"quiz-question-0\"]",
+      "x": 37,
+      "y": 16,
+      "w": 1169,
+      "h": 158
+    },
+    {
+      "selector": "[data-testid=\"quiz-grade-0-clean\"]",
+      "x": 1109,
+      "y": 135,
+      "w": 83,
+      "h": 26
+    },
+    {
+      "selector": "[data-testid=\"quiz-grade-0-mistake\"]",
+      "x": 931,
+      "y": 135,
+      "w": 36,
+      "h": 26
+    }
+  ],
+  "quiz-mistake": [
+    {
+      "selector": "[data-testid=\"quiz-error-kind-2\"]",
+      "x": 1058,
+      "y": 423,
+      "w": 135,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"quiz-add-error-2\"]",
+      "x": 953,
+      "y": 427,
+      "w": 97,
+      "h": 26
+    },
+    {
+      "selector": "[data-testid=\"quiz-save-grades\"]",
+      "x": 1080,
+      "y": 478,
+      "w": 81,
+      "h": 30
+    }
+  ],
+  "quiz-training-setup": [
+    {
+      "selector": "[data-testid=\"training-kind\"]",
+      "x": 1068,
+      "y": 276,
+      "w": 160,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"training-source\"]",
+      "x": 930,
+      "y": 276,
+      "w": 126,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"training-surah\"]",
+      "x": 848,
+      "y": 276,
+      "w": 70,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"training-from\"]",
+      "x": 684,
+      "y": 276,
+      "w": 152,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"training-to\"]",
+      "x": 520,
+      "y": 276,
+      "w": 152,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"training-count\"]",
+      "x": 449,
+      "y": 276,
+      "w": 59,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"training-generate\"]",
+      "x": 1149,
+      "y": 318,
+      "w": 79,
+      "h": 30
+    }
+  ],
+  "quiz-training": [
+    {
+      "selector": "[data-testid=\"training-item-0\"]",
+      "x": 37,
+      "y": 16,
+      "w": 1172,
+      "h": 226
+    },
+    {
+      "selector": "[data-testid=\"training-text-0\"]",
+      "x": 50,
+      "y": 154,
+      "w": 1146,
+      "h": 32
+    },
+    {
+      "selector": "[data-testid=\"training-grade-0-clean\"]",
+      "x": 1112,
+      "y": 203,
+      "w": 83,
+      "h": 26
+    }
+  ],
+  "quiz-training-mistake": [
+    {
+      "selector": "[data-testid=\"training-add-error-2\"]",
+      "x": 989,
+      "y": 427,
+      "w": 64,
+      "h": 26
+    },
+    {
+      "selector": "[data-testid=\"training-save\"]",
+      "x": 1075,
+      "y": 474,
+      "w": 86,
+      "h": 30
+    }
+  ],
+  "quiz-training-oral": [
+    {
+      "selector": "[data-testid=\"training-kind\"]",
+      "x": 1068,
+      "y": 425,
+      "w": 160,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"training-profile\"]",
+      "x": 830,
+      "y": 425,
+      "w": 88,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"training-oral-notice\"]",
+      "x": 37,
+      "y": 467,
+      "w": 1191,
+      "h": 20
+    },
+    {
+      "selector": "[data-testid=\"training-generate\"]",
+      "x": 1149,
+      "y": 499,
+      "w": 79,
+      "h": 30
+    }
+  ],
+  "quiz-confusion": [
+    {
+      "selector": "[data-testid=\"pair-practice\"]",
+      "x": 37,
+      "y": 370,
+      "w": 1191,
+      "h": 258
+    },
+    {
+      "selector": "[data-testid=\"pair-text-a\"]",
+      "x": 648,
+      "y": 467,
+      "w": 559,
+      "h": 95
+    },
+    {
+      "selector": "[data-testid=\"pair-b-hidden\"]",
+      "x": 59,
+      "y": 461,
+      "w": 559,
+      "h": 20
+    },
+    {
+      "selector": "[data-testid=\"pair-toggle-b\"]",
+      "x": 1109,
+      "y": 589,
+      "w": 106,
+      "h": 26
+    }
+  ],
+  "quiz-confusion-revealed": [
+    {
+      "selector": "[data-testid=\"pair-text-a\"]",
+      "x": 648,
+      "y": 467,
+      "w": 559,
+      "h": 95
+    },
+    {
+      "selector": "[data-testid=\"pair-text-b\"]",
+      "x": 59,
+      "y": 467,
+      "w": 559,
+      "h": 63
+    }
+  ],
+  "reports": [
+    {
+      "selector": "[data-testid=\"print-day\"]",
+      "x": 1161,
+      "y": 297,
+      "w": 82,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"print-plan\"]",
+      "x": 988,
+      "y": 297,
+      "w": 56,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"print-dashboard\"]",
+      "x": 890,
+      "y": 297,
+      "w": 90,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"print-tracking\"]",
+      "x": 447,
+      "y": 297,
+      "w": 140,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"print-certificates\"]",
+      "x": 325,
+      "y": 297,
+      "w": 113,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"print-class\"]",
+      "x": 1015,
+      "y": 335,
+      "w": 92,
+      "h": 30
+    }
+  ],
+  "reports-day-preview": [],
+  "reports-class-preview": [],
+  "reports-periods": [
+    {
+      "selector": "[data-testid=\"period-reports-card\"]",
+      "x": 20,
+      "y": 354,
+      "w": 1225,
+      "h": 172
+    },
+    {
+      "selector": "[data-testid=\"print-period-report\"]",
+      "x": 867,
+      "y": 466,
+      "w": 116,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"print-periods-history\"]",
+      "x": 731,
+      "y": 466,
+      "w": 124,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"export-ics\"]",
+      "x": 1154,
+      "y": 598,
+      "w": 74,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"export-playlist\"]",
+      "x": 962,
+      "y": 598,
+      "w": 184,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"export-state\"]",
+      "x": 827,
+      "y": 598,
+      "w": 127,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"export-dashboard-html\"]",
+      "x": 362,
+      "y": 598,
+      "w": 205,
+      "h": 30
+    }
+  ],
+  "settings-profile": [
+    {
+      "selector": "[data-testid=\"current-profile-card\"]",
+      "x": 20,
+      "y": 209,
+      "w": 1225,
+      "h": 275
+    },
+    {
+      "selector": "[data-testid=\"config-form\"] h3",
+      "x": 37,
+      "y": 517,
+      "w": 1191,
+      "h": 23
+    }
+  ],
+  "settings-plan": [
+    {
+      "selector": "[data-testid=\"config-prep-week\"]",
+      "x": 1212,
+      "y": 357,
+      "w": 13,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"config-unit\"]",
+      "x": 999,
+      "y": 425,
+      "w": 229,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"config-start-date\"]",
+      "x": 518,
+      "y": 425,
+      "w": 229,
+      "h": 30
+    }
+  ],
+  "settings-plan-save": [
+    {
+      "selector": "[data-testid=\"save-config\"]",
+      "x": 1130,
+      "y": 425,
+      "w": 98,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"switch-plan\"]",
+      "x": 891,
+      "y": 425,
+      "w": 174,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"switch-plan-hint\"]",
+      "x": 37,
+      "y": 467,
+      "w": 1191,
+      "h": 40
+    }
+  ],
+  "settings-periods": [
+    {
+      "selector": "[data-testid=\"plan-periods\"]",
+      "x": 20,
+      "y": 289,
+      "w": 1225,
+      "h": 301
+    },
+    {
+      "selector": "[data-testid=\"settings-print-periods\"]",
+      "x": 1078,
+      "y": 378,
+      "w": 150,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"create-profile\"]",
+      "x": 1097,
+      "y": 694,
+      "w": 131,
+      "h": 30
+    }
+  ],
+  "settings-pause-reminder": [
+    {
+      "selector": "[data-testid=\"pause-card\"]",
+      "x": 20,
+      "y": 354,
+      "w": 1225,
+      "h": 171
+    },
+    {
+      "selector": "[data-testid=\"pause-from\"]",
+      "x": 1105,
+      "y": 466,
+      "w": 123,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"pause-to\"]",
+      "x": 970,
+      "y": 466,
+      "w": 123,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"pause-apply\"]",
+      "x": 830,
+      "y": 466,
+      "w": 128,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"reminder-card\"]",
+      "x": 20,
+      "y": 541,
+      "w": 1225,
+      "h": 171
+    },
+    {
+      "selector": "[data-testid=\"reminder-enabled\"]",
+      "x": 1212,
+      "y": 650,
+      "w": 13,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"save-reminder\"]",
+      "x": 645,
+      "y": 653,
+      "w": 49,
+      "h": 30
+    }
+  ],
+  "confirm-dialog": [
+    {
+      "selector": "[data-testid=\"confirm-dialog\"]",
+      "x": 0,
+      "y": 0,
+      "w": 1265,
+      "h": 880
+    },
+    {
+      "selector": "[data-testid=\"confirm-yes\"]",
+      "x": 941,
+      "y": 451,
+      "w": 49,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"confirm-no\"]",
+      "x": 885,
+      "y": 451,
+      "w": 48,
+      "h": 30
+    }
+  ],
+  "settings-backup": [
+    {
+      "selector": "[data-testid=\"backup-last\"]",
+      "x": 37,
+      "y": 288,
+      "w": 1191,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"backup-now\"]",
+      "x": 766,
+      "y": 159,
+      "w": 119,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"backup-bundle\"]",
+      "x": 493,
+      "y": 159,
+      "w": 265,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"restore-preview\"]",
+      "x": 37,
+      "y": 319,
+      "w": 1191,
+      "h": 242
+    },
+    {
+      "selector": "[data-testid=\"restore-integrity\"]",
+      "x": 50,
+      "y": 389,
+      "w": 1165,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"restore-confirm\"]",
+      "x": 1117,
+      "y": 506,
+      "w": 98,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"restore-cancel\"]",
+      "x": 1061,
+      "y": 506,
+      "w": 48,
+      "h": 30
+    }
+  ],
+  "settings-licences": [
+    {
+      "selector": "[data-testid=\"quran-text-credit\"]",
+      "x": 37,
+      "y": 495,
+      "w": 1191,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"license-note\"]",
+      "x": 37,
+      "y": 524,
+      "w": 1191,
+      "h": 18
+    },
+    {
+      "selector": "[data-testid=\"typography-sample\"]",
+      "x": 37,
+      "y": 709,
+      "w": 1191,
+      "h": 118
+    }
+  ],
+  "reminder-banner": [
+    {
+      "selector": "[data-testid=\"reminder-banner\"]",
+      "x": 20,
+      "y": 142,
+      "w": 1225,
+      "h": 42
+    },
+    {
+      "selector": "[data-testid=\"reminder-open\"]",
+      "x": 518,
+      "y": 150,
+      "w": 59,
+      "h": 26
+    },
+    {
+      "selector": "[data-testid=\"reminder-dismiss\"]",
+      "x": 436,
+      "y": 150,
+      "w": 66,
+      "h": 26
+    }
+  ],
+  "dashboard-upcoming-prep": [
+    {
+      "selector": "[data-testid=\"dashboard-hero\"]",
+      "x": 20,
+      "y": 150,
+      "w": 1225,
+      "h": 217
+    },
+    {
+      "selector": "[data-testid=\"upcoming-prep-banner\"]",
+      "x": 20,
+      "y": 407,
+      "w": 1225,
+      "h": 269
+    }
+  ],
+  "today-upcoming-prep": [
+    {
+      "selector": "[data-testid=\"upcoming-prep-card\"]",
+      "x": 20,
+      "y": 247,
+      "w": 1240,
+      "h": 304
+    },
+    {
+      "selector": "[data-testid=\"upcoming-open-mushaf\"]",
+      "x": 229,
+      "y": 264,
+      "w": 126,
+      "h": 30
+    },
+    {
+      "selector": "[data-testid=\"upcoming-preview-day1\"]",
+      "x": 37,
+      "y": 264,
+      "w": 184,
+      "h": 30
+    }
+  ],
+  "plan-prep-week": [
+    {
+      "selector": "[data-testid=\"prep-week\"]",
+      "x": 20,
+      "y": 334,
+      "w": 1225,
+      "h": 426
+    }
+  ],
+  "plan-reverse": [
+    {
+      "selector": ".kpis",
+      "x": 20,
+      "y": 209,
+      "w": 1225,
+      "h": 109
+    },
+    {
+      "selector": "[data-testid=\"prep-week\"]",
+      "x": 20,
+      "y": 334,
+      "w": 1225,
+      "h": 426
+    }
+  ],
+  "plan-half-page": [
+    {
+      "selector": ".kpis",
+      "x": 20,
+      "y": 209,
+      "w": 1225,
+      "h": 109
+    },
+    {
+      "selector": "[data-testid=\"plan-table\"]",
+      "x": 21,
+      "y": 377,
+      "w": 1223,
+      "h": 503
+    }
+  ],
+  "plan-ayah": [
+    {
+      "selector": ".kpis",
+      "x": 20,
+      "y": 209,
+      "w": 1225,
+      "h": 109
+    },
+    {
+      "selector": "[data-testid=\"plan-table\"]",
+      "x": 21,
+      "y": 377,
+      "w": 1223,
+      "h": 503
+    }
+  ],
+  "plan-topics": [
+    {
+      "selector": ".kpis",
+      "x": 20,
+      "y": 209,
+      "w": 1225,
+      "h": 109
+    },
+    {
+      "selector": "[data-testid=\"plan-table\"]",
+      "x": 21,
+      "y": 377,
+      "w": 1223,
+      "h": 461
+    }
+  ],
+  "landing-plans": [
+    {
+      "selector": "[data-testid=\"landing-new-plan\"]",
+      "x": 618,
+      "y": 363,
+      "w": 183,
+      "h": 40
+    },
+    {
+      "selector": "[data-testid=\"landing-settings\"]",
+      "x": 479,
+      "y": 363,
+      "w": 130,
+      "h": 40
+    },
+    {
+      "selector": "[data-testid=\"landing-plans\"]",
+      "x": 276,
+      "y": 451,
+      "w": 728,
+      "h": 263
+    },
+    {
+      "selector": "[data-testid=\"landing-plans-count\"]",
+      "x": 293,
+      "y": 471,
+      "w": 71,
+      "h": 18
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+Bundled fonts — husunquran («حُصُون»)
+=====================================
+
+1) Noto Naskh Arabic
+   Source: Noto Fonts (Google / notofonts)
+   Files: NotoNaskhArabic-Regular.ttf, NotoNaskhArabic-Bold.ttf
+   License: SIL Open Font License 1.1 (see OFL-NotoNaskhArabic.txt)
+   Used for Arabic body text, plan/today/report content and print views.
+
+2) Droid Arabic Kufi
+   Designer: Pascal Zoghbi
+   File: DroidArabicKufi.ttf
+   License: Apache License 2.0 (see Apache-2.0-DroidArabicKufi.txt)
+   Used for Arabic titles and headings (app + print views).
+
+3) Amiri Quran
+   Copyright 2010-2022 The Amiri Project Authors (https://github.com/aliftype/amiri)
+   File: AmiriQuran.ttf
+   License: SIL Open Font License 1.1 (see OFL-AmiriQuran.txt)
+   Used for the in-app Mushaf page text (Uthmani Naskh).
+
+All fonts are bundled locally in the portable exe; no remote fonts or CDNs are used.
