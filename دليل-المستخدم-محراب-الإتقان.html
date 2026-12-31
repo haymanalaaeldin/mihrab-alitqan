@@ -74,6 +74,39 @@
   }
   .back-top:hover { background: var(--green-dark); text-decoration: none; }
 
+  /* Page-edge navigation follows the groups in the table of contents. */
+  @media screen {
+    body { padding-right: 52px; }
+    .book > section { scroll-margin-top: calc(var(--doc-toolbar-height, 76px) + 10px); }
+    .chapter-tabs {
+      position: fixed; right: max(0px, calc((100% - 52px - 1060px) / 2));
+      top: calc(var(--doc-toolbar-height, 76px) + 16px); bottom: 8px;
+      z-index: 65; width: 52px; max-height: 650px; overflow-y: auto;
+      display: flex; flex-direction: column; padding: 3px 3px 3px 0;
+      background: var(--cream); border: 1px solid var(--green-line); border-left: 0;
+      border-radius: 0 8px 8px 0;
+      scrollbar-width: thin;
+    }
+    .chapter-tabs a {
+      flex: 1 0 84px; min-height: 84px; max-height: 120px;
+      display: flex; align-items: center; justify-content: center;
+      writing-mode: vertical-rl; text-orientation: mixed;
+      padding: 4px; color: var(--green-dark); background: var(--green-soft);
+      border: 1px solid var(--green-line); border-radius: 0 10px 10px 0;
+      box-shadow: 0 2px 2px rgba(10, 30, 24, 0.08);
+      font-size: 13px; line-height: 1.35; text-align: center; text-decoration: none;
+    }
+    .chapter-tabs a:hover { background: #d7eee3; text-decoration: none; }
+    .chapter-tabs a[aria-current="location"] { background: var(--green); color: #fff; font-weight: 700; }
+    .chapter-tabs a:focus-visible { outline: 3px solid var(--amber); outline-offset: -4px; }
+  }
+  @media screen and (max-width: 600px) {
+    body { padding-right: 44px; }
+    .chapter-tabs { right: 0; width: 44px; }
+    .chapter-tabs a { font-size: 12px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
   .cover {
     min-height: calc(100vh - 120px);
     display: flex; flex-direction: column; justify-content: center;
@@ -110,6 +143,7 @@
   .toc-group { margin-bottom: 20px; }
   .toc-group-title { display: flex; align-items: center; gap: 10px; font-family: var(--font-head); font-size: 12.5px; font-weight: 400; color: var(--green); margin: 0 0 8px; }
   .toc-group-title::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, var(--green-line), transparent); }
+  .pdf-group-label, .group-divider { display: none; }
   .toc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
   .toc-item { display: flex; align-items: flex-start; gap: 11px; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; color: var(--ink); transition: border-color .15s, box-shadow .15s, transform .15s; }
   .toc-item:hover { border-color: #8fbfae; box-shadow: 0 3px 12px rgba(11, 107, 85, 0.09); text-decoration: none; transform: translateY(-1px); }
@@ -189,13 +223,16 @@
   }
 
   /* ================= PRINT / BOOK EDITION (A4) ================= */
-  @page { size: A4; margin: 19mm 17mm 20mm 17mm; }
+  /* The content width is unchanged; the 44pt tab rail shifts its center left. */
+  @page { size: A4; margin: 19mm 24.76mm 20mm 9.24mm; }
+  @page cover { size: A4; margin: 19mm 17mm 20mm 17mm; }
   @media print {
     html, body { background: #fff !important; }
     body { font-size: 11.2pt; line-height: 1.85; color: #1b2a26; }
     .no-print, .doc-toolbar, .back-top { display: none !important; }
     .book { max-width: none; margin: 0; border-radius: 0; box-shadow: none; background: #fff; overflow: visible; }
     .cover {
+      page: cover;
       height: 250mm; min-height: 0; break-after: page; page-break-after: always;
       padding: 20mm 15mm;
       border: 1pt solid #0b6b55;
@@ -224,6 +261,8 @@
     .toc-groups { margin-top: 2.8mm; }
     .toc-group { margin-bottom: 2.1mm; }
     .toc-group-title { font-size: 8.8pt; line-height: 1.5; margin-bottom: 0.6mm; gap: 2.4mm; }
+    .screen-group-label { display: none; }
+    .pdf-group-label { display: inline; color: inherit; }
     .toc-grid { display: block; }
     .toc-item { display: flex; align-items: baseline; gap: 1.7mm; background: none; border: 0; border-radius: 0; padding: 0.2mm 0; color: inherit; break-inside: avoid; }
     .toc-item:hover { box-shadow: none; transform: none; }
@@ -291,6 +330,22 @@
     .appendix table.table th, .appendix table.table td { padding: 0.9mm 1.3mm; }
     .footer-note { margin-top: 7mm; padding-top: 3mm; font-size: 9pt; }
     .two-col { grid-template-columns: 1fr 1fr; gap: 4mm; }
+
+    /* A quiet divider for each contents group; hidden in the HTML edition. */
+    .group-divider {
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      position: relative; height: 250mm; padding: 18mm 20mm;
+      break-before: page; page-break-before: always;
+      break-after: page; page-break-after: always;
+      background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 3 L64 17 L83 17 L83 36 L97 50 L83 64 L83 83 L64 83 L50 97 L36 83 L17 83 L17 64 L3 50 L17 36 L17 17 L36 17 Z' fill='none' stroke='%23e4ede8' stroke-width='.5'/%3E%3Cpath d='M50 3 L64 17 L83 17 L83 36 L97 50 L83 64 L83 83 L64 83 L50 97 L36 83 L17 83 L17 64 L3 50 L17 36 L17 17 L36 17 Z' transform='translate(4 4) scale(.92)' fill='none' stroke='%23edf3ef' stroke-width='.5'/%3E%3C/svg%3E") center / 155mm 155mm no-repeat !important;
+      -webkit-print-color-adjust: exact; print-color-adjust: exact;
+    }
+    .group-divider p, .group-divider .divider-rule { position: relative; text-align: center; }
+    .divider-kicker { display: none; }
+    .divider-title { font-family: var(--font-body); font-size: 36pt; font-weight: 700; line-height: 1.5; color: #05382c; margin: 0; }
+    .divider-rule { width: 48mm; height: 0.7pt; background: #9dbbb0; margin: 8mm 0; }
+    .divider-rule::after { content: ""; position: absolute; left: 50%; top: 50%; width: 3mm; height: 3mm; background: #0b6b55; border: 1.5mm solid #fff; transform: translate(-50%, -50%) rotate(45deg); box-sizing: content-box; }
+    .divider-detail { font-size: 15pt; color: #52645e; margin: 0; }
   }
 
 </style>
@@ -309,6 +364,16 @@
       <a href="#ch-12">المشكلات</a>
       <a class="doc-quick" href="البداية-السريعة-محراب-الإتقان.pdf">البداية السريعة</a>
     </div>
+  </nav>
+
+  <nav class="chapter-tabs no-print" aria-label="التنقل بين مجموعات الدليل">
+    <a href="#toc">الفهرس</a>
+    <a href="#intro">ابدأ من هنا</a>
+    <a href="#ch-3">رحلتك اليومية</a>
+    <a href="#ch-6">المتابعة والتقوية</a>
+    <a href="#ch-9">الاستمرارية والمعلّم</a>
+    <a href="#ch-14">ما يتجاوز التطبيق التقليدي</a>
+    <a href="#app-a">الملاحق</a>
   </nav>
 
 <main class="book">
@@ -337,132 +402,132 @@
 
   <div class="toc-groups">
     <div class="toc-group">
-      <p class="toc-group-title">ابدأ من هنا</p>
+      <p class="toc-group-title"><span class="screen-group-label">ابدأ من هنا</span><a class="pdf-group-label" href="#divider-start">ابدأ من هنا</a></p>
       <div class="toc-grid">
         <a class="toc-item" href="#intro">
           <span class="toc-num">م</span>
           <span class="toc-text"><span class="toc-name">مقدمة: كيف تقرأ هذا الدليل</span><span class="toc-desc">لمن كُتب، وكيف تستفيد من الصور والخطوات</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="intro">3</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="intro">4</span>
         </a>
         <a class="toc-item" href="#ch-0">
           <span class="toc-num">0</span>
           <span class="toc-text"><span class="toc-name">فكرة الحصون الخمسة في دقيقتين</span><span class="toc-desc">الحصون اليومية، أسبوع التحضير، وما لا يفعله التطبيق</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-0">5</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-0">6</span>
         </a>
         <a class="toc-item" href="#ch-1">
           <span class="toc-num">1</span>
           <span class="toc-text"><span class="toc-name">التشغيل الأول وإنشاء خطتك</span><span class="toc-desc">شاشة البداية، معالج الخطة، والعودة إلى خططك</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-1">7</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-1">8</span>
         </a>
         <a class="toc-item" href="#ch-2">
           <span class="toc-num">2</span>
           <span class="toc-text"><span class="toc-name">جولة في الشاشة الرئيسية</span><span class="toc-desc">الشريط العلوي، أقسام التطبيق، ولوحة المتابعة</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-2">13</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-2">14</span>
         </a>
       </div>
     </div>
 
     <div class="toc-group">
-      <p class="toc-group-title">رحلتك اليومية</p>
+      <p class="toc-group-title"><span class="screen-group-label">رحلتك اليومية</span><a class="pdf-group-label" href="#divider-daily">رحلتك اليومية</a></p>
       <div class="toc-grid">
         <a class="toc-item" href="#ch-3">
           <span class="toc-num">3</span>
           <span class="toc-text"><span class="toc-name">خطتك: قراءة الجدول والتخطيط للمستقبل</span><span class="toc-desc">الجدول الملوّن، أسبوع التحضير، الأهداف وإعادة الجدولة</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-3">16</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-3">18</span>
         </a>
         <a class="toc-item" href="#ch-4">
           <span class="toc-num">4</span>
           <span class="toc-text"><span class="toc-name">يومك الدراسي: من التحضير إلى الإنجاز</span><span class="toc-desc">بطاقة اليوم، الجلسة الموجهة، أسبوع التحضير، والاستماع</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-4">20</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-4">22</span>
         </a>
         <a class="toc-item" href="#ch-5">
           <span class="toc-num">5</span>
           <span class="toc-text"><span class="toc-name">المصحف داخل التطبيق</span><span class="toc-desc">المهام المرتبطة بيومك وتصفّح المصحف كاملًا</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-5">29</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-5">31</span>
         </a>
       </div>
     </div>
 
     <div class="toc-group">
-      <p class="toc-group-title">المتابعة والتقوية</p>
+      <p class="toc-group-title"><span class="screen-group-label">المتابعة والتقوية</span><a class="pdf-group-label" href="#divider-practice">المتابعة والتقوية</a></p>
       <div class="toc-grid">
         <a class="toc-item" href="#ch-6">
           <span class="toc-num">6</span>
           <span class="toc-text"><span class="toc-name">الأخطاء: تسجيلها ومراجعتها والاسترجاع</span><span class="toc-desc">سجل الأخطاء، الحل والمراقبة، الاسترجاع والتثبيت</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-6">34</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-6">37</span>
         </a>
         <a class="toc-item" href="#ch-7">
           <span class="toc-num">7</span>
           <span class="toc-text"><span class="toc-name">الاختبار والتسميع والتدريب</span><span class="toc-desc">الأسئلة، التسميع قبل الكشف، التحقق الشفهي، المتشابهات</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-7">38</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-7">41</span>
         </a>
         <a class="toc-item" href="#ch-8">
           <span class="toc-num">8</span>
           <span class="toc-text"><span class="toc-name">التقارير والطباعة والتصدير</span><span class="toc-desc">بطاقات اليوم، التقارير، تقارير الفترات، وملفات التصدير</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-8">47</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-8">50</span>
         </a>
       </div>
     </div>
 
     <div class="toc-group">
-      <p class="toc-group-title">الاستمرارية والمعلّم</p>
+      <p class="toc-group-title"><span class="screen-group-label">الاستمرارية والمعلّم</span><a class="pdf-group-label" href="#divider-continuity">الاستمرارية والمعلّم</a></p>
       <div class="toc-grid">
         <a class="toc-item" href="#ch-9">
           <span class="toc-num">9</span>
           <span class="toc-text"><span class="toc-name">النسخ الاحتياطي والاستعادة والأيام الفائتة</span><span class="toc-desc">حماية بياناتك، الإيقاف المؤقت، وبدء خطة جديدة</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-9">52</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-9">56</span>
         </a>
         <a class="toc-item" href="#ch-10">
           <span class="toc-num">10</span>
           <span class="toc-text"><span class="toc-name">للمعلّمين: متابعة عدة طلاب</span><span class="toc-desc">الملفات المستقلة، تقرير الملفات، والتحقق الشفهي</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-10">59</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-10">63</span>
         </a>
         <a class="toc-item" href="#ch-11">
           <span class="toc-num">11</span>
           <span class="toc-text"><span class="toc-name">الإعدادات: كل شيء في مكانه</span><span class="toc-desc">بطاقات الإعدادات وحقولها وخياراتها بالتفصيل</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-11">63</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-11">67</span>
         </a>
         <a class="toc-item" href="#ch-12">
           <span class="toc-num">12</span>
           <span class="toc-text"><span class="toc-name">المشكلات الشائعة وحلولها</span><span class="toc-desc">أجوبة سريعة لأكثر المواقف التي قد تحيّرك</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-12">70</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-12">74</span>
         </a>
         <a class="toc-item" href="#ch-13">
           <span class="toc-num">13</span>
           <span class="toc-text"><span class="toc-name">مرجع سريع ومسرد المصطلحات</span><span class="toc-desc">«أين أجد…؟» ولوحة المفاتيح ومعاني المصطلحات</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-13">73</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-13">77</span>
         </a>
       </div>
     </div>
 
     <div class="toc-group">
-      <p class="toc-group-title">ما يتجاوز التطبيق التقليدي</p>
+      <p class="toc-group-title"><span class="screen-group-label">ما يتجاوز التطبيق التقليدي</span><a class="pdf-group-label" href="#divider-features">ما يتجاوز التطبيق التقليدي</a></p>
       <div class="toc-grid">
         <a class="toc-item" href="#ch-14">
           <span class="toc-num">14</span>
           <span class="toc-text"><span class="toc-name">مزايا محراب الإتقان التي تتجاوز الحصون الخمسة التقليدية</span><span class="toc-desc">الترتيب العكسي، الوحدات المتعددة (نصف صفحة، آية، موضوعات…)، والمزيد</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-14">76</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="ch-14">81</span>
         </a>
       </div>
     </div>
 
     <div class="toc-group">
-      <p class="toc-group-title">الملاحق</p>
+      <p class="toc-group-title"><span class="screen-group-label">الملاحق</span><a class="pdf-group-label" href="#divider-appendices">الملاحق</a></p>
       <div class="toc-grid">
         <a class="toc-item toc-app" href="#app-a">
           <span class="toc-num">أ</span>
           <span class="toc-text"><span class="toc-name">ملحق أ: تدقيق تغطية الميزات</span><span class="toc-desc">كل ميزة وأين شُرحت في الدليل</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="app-a">83</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="app-a">89</span>
         </a>
         <a class="toc-item toc-app" href="#app-b">
           <span class="toc-num">ب</span>
           <span class="toc-text"><span class="toc-name">ملحق ب: مراجعة قابلية الاستخدام والتحقق</span><span class="toc-desc">كيف أُعدّ الدليل وما تحققنا منه وما بقي</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="app-b">86</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="app-b">92</span>
         </a>
         <a class="toc-item toc-app" href="#app-c">
           <span class="toc-num">ج</span>
           <span class="toc-text"><span class="toc-name">ملحق ج: معلومات الإصدار والترخيص والبيانات</span><span class="toc-desc">الإصدار، التراخيص، مصادر النص، ومجلدات البيانات</span></span>
-          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="app-c">89</span>
+          <span class="toc-leader" aria-hidden="true"></span><span class="toc-page" data-toc="app-c">95</span>
         </a>
       </div>
     </div>
@@ -471,6 +536,7 @@
   <p class="toc-sub">الأشكال مرقّمة بأرقام الفصول (مثل «الشكل 4-2»). داخل كل شكل توجد أرقام خضراء تشير إلى العناصر المشروحة تحته مباشرةً. أرقام الصفحات بجانب كل فصل تظهر في نسخة الطباعة وPDF.</p>
 </section>
 
+<section class="group-divider" id="divider-start"><p class="divider-kicker">القسم الأول</p><p class="divider-title">ابدأ من هنا</p><span class="divider-rule"></span><p class="divider-detail">المقدمة · الفصول <bdi dir="ltr">٠–٢</bdi></p></section>
 <!-- ===================== INTRO ===================== -->
 <section class="front" id="intro">
   <p class="ch-kicker">مقدمة</p>
@@ -764,6 +830,7 @@
 </section>
 
 <!-- ===================== CH 3 ===================== -->
+<section class="group-divider" id="divider-daily"><p class="divider-kicker">القسم الثاني</p><p class="divider-title">رحلتك اليومية</p><span class="divider-rule"></span><p class="divider-detail">الفصول <bdi dir="ltr">٣–٥</bdi></p></section>
 <section class="chapter" id="ch-3">
   <p class="ch-kicker">الفصل 3</p>
   <h1 class="ch-title">خطتك: قراءة الجدول والتخطيط للمستقبل</h1>
@@ -1148,6 +1215,7 @@
 </section>
 
 <!-- ===================== CH 6 ===================== -->
+<section class="group-divider" id="divider-practice"><p class="divider-kicker">القسم الثالث</p><p class="divider-title">المتابعة والتقوية</p><span class="divider-rule"></span><p class="divider-detail">الفصول <bdi dir="ltr">٦–٨</bdi></p></section>
 <section class="chapter" id="ch-6">
   <p class="ch-kicker">الفصل 6</p>
   <h1 class="ch-title">الأخطاء: تسجيلها ومراجعتها والاسترجاع</h1>
@@ -1526,6 +1594,7 @@
 </section>
 
 <!-- ===================== CH 9 ===================== -->
+<section class="group-divider" id="divider-continuity"><p class="divider-kicker">القسم الرابع</p><p class="divider-title">الاستمرارية والمعلّم</p><span class="divider-rule"></span><p class="divider-detail">الفصول <bdi dir="ltr">٩–١٣</bdi></p></section>
 <section class="chapter" id="ch-9">
   <p class="ch-kicker">الفصل 9</p>
   <h1 class="ch-title">النسخ الاحتياطي والاستعادة والأيام الفائتة</h1>
@@ -2119,6 +2188,7 @@
 
 
 <!-- ===================== CH 14 (special chapter: beyond the traditional method sheet) ===================== -->
+<section class="group-divider" id="divider-features"><p class="divider-kicker">القسم الخامس</p><p class="divider-title">ما يتجاوز<br>التطبيق التقليدي</p><span class="divider-rule"></span><p class="divider-detail">الفصل ١٤</p></section>
 <section class="chapter" id="ch-14">
   <p class="ch-kicker">الفصل 14</p>
   <h1 class="ch-title">مزايا محراب الإتقان التي تتجاوز الحصون الخمسة التقليدية</h1>
@@ -2281,6 +2351,7 @@
 
 
 <!-- ===================== APPENDIX A ===================== -->
+<section class="group-divider" id="divider-appendices"><p class="divider-kicker">القسم السادس</p><p class="divider-title">الملاحق</p><span class="divider-rule"></span><p class="divider-detail">التغطية · التحقق · معلومات الإصدار</p></section>
 <section class="appendix" id="app-a">
   <p class="ch-kicker">الملحق أ</p>
   <h1 class="ch-title">تدقيق تغطية الميزات</h1>
@@ -2441,5 +2512,52 @@
 
 <a class="back-top no-print" href="#toc" aria-label="العودة إلى المحتويات">↑ المحتويات</a>
 </main>
+<script>
+  // Links work without JavaScript; this only marks the section currently being read.
+  (() => {
+    const toolbar = document.querySelector('.doc-toolbar');
+    const navigation = document.querySelector('.chapter-tabs');
+    const tabs = Array.from(navigation.querySelectorAll('a'));
+    const targets = tabs.map((tab) => document.querySelector(tab.getAttribute('href')));
+    let ticking = false;
+    let lastActive = -1;
+
+    function updateTabs() {
+      ticking = false;
+      const toolbarBottom = toolbar.getBoundingClientRect().bottom;
+      document.documentElement.style.setProperty('--doc-toolbar-height', `${toolbar.offsetHeight}px`);
+      let active = -1;
+      targets.forEach((target, index) => {
+        if (target && target.getBoundingClientRect().top <= toolbarBottom + 18) active = index;
+      });
+      const last = targets[targets.length - 1];
+      if (last && window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2 &&
+          last.getBoundingClientRect().top < window.innerHeight * 0.8) active = targets.length - 1;
+      tabs.forEach((tab, index) => {
+        if (index === active) tab.setAttribute('aria-current', 'location');
+        else tab.removeAttribute('aria-current');
+      });
+      if (active >= 0 && active !== lastActive) {
+        const navRect = navigation.getBoundingClientRect();
+        const tabRect = tabs[active].getBoundingClientRect();
+        if (tabRect.top < navRect.top) navigation.scrollTop += tabRect.top - navRect.top;
+        else if (tabRect.bottom > navRect.bottom) navigation.scrollTop += tabRect.bottom - navRect.bottom;
+      }
+      lastActive = active;
+    }
+
+    function scheduleUpdate() {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateTabs);
+      }
+    }
+
+    window.addEventListener('scroll', scheduleUpdate, { passive: true });
+    window.addEventListener('resize', scheduleUpdate);
+    if ('ResizeObserver' in window) new ResizeObserver(scheduleUpdate).observe(toolbar);
+    updateTabs();
+  })();
+</script>
 </body>
 </html>
